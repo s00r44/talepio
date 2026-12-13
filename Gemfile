@@ -6,7 +6,7 @@ gem "rails", "~> 8.1.4"
 gem "propshaft"
 # SQLite locally and in CI, PostgreSQL on Render
 gem "sqlite3", ">= 2.1", group: %i[ development test ]
-gem "pg", "~> 1.5", group: :production
+gem "pg", "~> 1.7", group: :production
 
 # Turkish locale data (dates, validation messages)
 gem "rails-i18n", "~> 8.0"
